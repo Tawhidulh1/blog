@@ -14,9 +14,9 @@ timezone: America/New_York
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Tawhidul's devlog
+title: Tawhidul Hasan
 
-tagline: A place for devlog
+tagline: A place to store devlog
 
 description: >- # used by seo meta and the atom feed
   Devlogs for my projects, experimentations, and learning. 
