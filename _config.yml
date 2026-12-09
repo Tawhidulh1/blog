@@ -182,9 +182,6 @@ collections:
   tabs:
     output: true
     sort_by: order
-  pages:
-    output: true
-    permalink: /:path/
 
 defaults:
   - scope:
@@ -207,11 +204,6 @@ defaults:
     values:
       layout: page
       permalink: /:title/
-  - scope:
-      path: ""
-      type: pages # standalone pages in `_pages`
-    values:
-      layout: page
 
 sass:
   style: compressed
